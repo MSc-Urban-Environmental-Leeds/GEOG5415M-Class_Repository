@@ -25,6 +25,8 @@ points_list = [
     [ 37.851632607772046, 15.28588276276153, "Amazing holiday" ],
     [ 48.8584, 2.2945, "Eiffel Tower" ],
     [ 53.7956, -1.5480, "Leeds Train Station" ],
+    [16.9373, 82.2327, "Tea Time"],
+    [54.6377, -5.9357, "BREW by the Cave"],
 ]
 
 def get_points():
