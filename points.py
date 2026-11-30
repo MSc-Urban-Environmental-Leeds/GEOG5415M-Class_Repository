@@ -29,6 +29,7 @@ points_list = [
     [ 53.7918, -1.5322, "Royal Armouries Museum" ]
     [53.8009, -1.5406, "Leeds Grand Theatre, Leeds, UK"],
     [53.96223, -1.082112, "York Minster, York, UK"],
+    [54.6374, -5.9361, "BREW by the Cave"], 
 ]
 
 def get_points():
