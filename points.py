@@ -25,6 +25,8 @@ points_list = [
     [ 37.851632607772046, 15.28588276276153, "Amazing holiday" ],
     [ 48.8584, 2.2945, "Eiffel Tower" ],
     [ 53.7956, -1.5480, "Leeds Train Station" ],
+    [ 53.7963, -1.5396, "Leeds Kirkgate Market" ],
+    [ 53.7918, -1.5322, "Royal Armouries Museum" ]
     [53.8009, -1.5406, "Leeds Grand Theatre, Leeds, UK"],
     [53.96223, -1.082112, "York Minster, York, UK"],
 ]
