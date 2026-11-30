@@ -20,7 +20,8 @@ points_list = [
     [ 48.8584, 2.2945, "Eiffel Tower" ],
     [ 53.7956, -1.5480, "Leeds Train Station" ],
     [25.76333, 100.18750, "Erhai Lake, Dali, Yunnan, China"],
-    [53.96223, -1.082112, "York Minster, York, UK"],]
+    [53.96223, -1.082112, "York Minster, York, UK"],
+]
 
 def get_points():
     """Return the list of points"""
